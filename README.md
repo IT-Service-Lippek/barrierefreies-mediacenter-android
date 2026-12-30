@@ -1,24 +1,51 @@
 # Barrierefreies MediaCenter für Android und Android TV
 
-Hier veröffentlicht IT-Service Lippek signierte Installationspakete und Versionshinweise für die GitHub-Ausgabe.
+Mit dem Barrierefreien MediaCenter von IT-Service Lippek kannst du eigene Senderlisten einrichten, das TV-Programm mit TalkBack lesen und Aufnahmen planen. Du brauchst Android 8 oder neuer und eine eigene Medienquelle. Senderlisten und Abonnements für TV-Inhalte sind nicht enthalten.
 
-## Installation
+## Welche Ausgabe passt zu mir?
 
-1. Öffne [alle Veröffentlichungen](https://github.com/blinddark/barrierefreies-mediacenter-android/releases). Vorabversionen tragen die Kennzeichnung „Pre-release“ und können noch Fehler enthalten.
+- [Im Google Play Store öffnen](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android) – Google Play übernimmt Installation und Updates. Die verfügbare Version hängt von deinem Gerät und deiner Testteilnahme ab.
+- [Aktuelle stabile GitHub-Version herunterladen](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest) – hier findest du die signierte APK, die Prüfsumme und die Änderungen. Ab 2.0.58 heißt diese Ausgabe **Barrierefreies MediaCenter · GitHub**.
+- [Android-Anleitung im Shop](https://it-service-lippek.de/mediacenter-android/) – TV-Quellen, Fernbedienung, TalkBack, Aufnahmen und häufige Fragen.
+
+Beide Apps können auf demselben Gerät installiert sein. Sie haben getrennte Einstellungen und Senderlisten. Für ein Update deiner bisherigen App bleibe bei derselben Ausgabe.
+
+## GitHub-Ausgabe installieren
+
+1. Öffne die [aktuelle stabile Version](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest). Falls du eine Vorabversion suchst, findest du sie unter [allen Veröffentlichungen](https://github.com/blinddark/barrierefreies-mediacenter-android/releases) mit der Kennzeichnung „Pre-release“.
 2. Lade unter „Assets“ die Datei mit der Endung **.apk** auf dein Gerät. Die automatisch erzeugten Quellcode-Archive sind keine Installationspakete.
 3. Öffne die APK und bestätige die Installation in Android. Wenn du der verwendeten App vorübergehend das Installieren erlaubst, kannst du die Erlaubnis danach wieder entziehen.
 
-Ab Version 2.0.58 heißt die App **Barrierefreies MediaCenter · GitHub**. Sie benötigt Android 8 oder neuer. Du kannst sie neben der [Google-Play-Ausgabe](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android) installieren. Beide Apps verwalten ihre Einstellungen und Senderlisten getrennt.
+Die GitHub-Beta 2.0.57 kannst du direkt auf 2.0.58 aktualisieren. Lass die bisherige App installiert, damit deine Daten erhalten bleiben.
+
+## Fernsehen und TalkBack
+
+1. Öffne **Einstellungen → TV, Programm und Netzwerk → TV-Quellen** und füge deine Quelle hinzu. Über den **Umzugsassistenten** kannst du auch eine eigene Televizo-Sicherung oder M3U-Liste prüfen und ausgewählte Quellen übernehmen.
+2. Wähle unter **TV** eine Gruppe und einen Sender. Mit TalkBack wischst du zum Eintrag und tippst doppelt. Auf Android TV benutzt du die Pfeiltasten und bestätigst mit OK.
+3. Im Live-Vollbild am TV wechseln **Links** und **Rechts** den Sender, wenn die Steuerung ausgeblendet ist. Ab 2.0.58 erscheint der Sender vier Sekunden lang, mit Programmdaten auch die Sendung und die Uhrzeiten. Die Einblendung übernimmt keinen Fokus.
+4. Bei Standardbelegung öffnet **OK** die Steuerung. Halte OK gedrückt und lass die Taste los, um beim Signal etwa „Drei Sender vor“ oder „Sender Das Erste“ zu sagen. Die Mikrofontaste kann die Google-Suche öffnen.
+
+Unter **Einstellungen → Wiedergabe und Bedienung → Player-Steuerelemente** wählst du die Ansagen beim Senderwechsel, die Primetime und die TalkBack-Bereichsansagen. Am Fernseher kannst du Start, Ende und Dauer zuschalten. Unter **Autostart und Wiedergabe** kannst du den letzten Sender oder einen noch nicht beendeten Film fortsetzen lassen.
 
 ## Lizenz auf demselben Gerät nutzen
 
-Öffne in der zweiten App **Einstellungen → MediaCenter-Lizenz → Pro aus der anderen MediaCenter-App übernehmen**. Bestätige die Freigabe in der bereits aktivierten App. Beide Ausgaben benötigen mindestens 2.0.57 im selben Android-Nutzerprofil und eine Internetverbindung. Der Lizenzplatz und das Ablaufdatum bleiben gleich. Das gilt auch für eine laufende Testlizenz.
+Öffne in der zweiten App **Einstellungen → MediaCenter-Lizenz → Pro aus der anderen MediaCenter-App übernehmen**. Bestätige die Freigabe in der bereits aktivierten App. Installiere beide Ausgaben ab Version 2.0.57 im selben Android-Nutzerprofil. Für die Übernahme brauchst du eine Internetverbindung. Der Lizenzplatz und das Ablaufdatum bleiben gleich. Das gilt auch für eine laufende Testlizenz.
 
 Käufe über Google Play verwaltest du weiter bei Google Play. In der GitHub-Ausgabe kannst du den Shop öffnen oder den Bestellschlüssel eingeben. Am Fernseher führt ein QR-Code zum Shop. Prüfe vor dem Anhaken der automatischen Aktivierung die letzten sechs Zeichen der Gerätekennung und kehre nach der Zahlung innerhalb einer Stunde in die App zurück.
 
+## Sichern und synchronisieren
+
+Öffne **Einstellungen → Cloud, Sicherung und Medienserver → Konfiguration sichern oder wiederherstellen**. Du kannst auch in den Einstellungen nach „Sicherung“ suchen.
+
+- **Einmalig sichern.** Wähle **Sicherung erstellen** und das Ziel. Verwende ein Passwort, wenn du Zugangsdaten übertragen möchtest. Unter **Sicherung wiederherstellen** prüfst du vor der Übernahme die Auswahl. Die Player-Steuerelemente sind immer in neuen Sicherungen enthalten und separat auswählbar.
+- **Speicher mit Pro verbinden.** Verbinde Google Drive oder OneDrive. Ab 2.0.58 kannst du auch **Nextcloud · WebDAV** über HTTPS oder **NAS · SMB 2/3** nutzen. Wähle einen vorhandenen, beschreibbaren Ordner. Verwende bei Nextcloud die WebDAV-Adresse und ein App-Passwort. Wähle **Prüfen und speichern**. Dein Aufnahmeziel bleibt unverändert.
+- **Regelmäßig abgleichen.** Wähle **Automatische Cloud-Synchronisierung**. Verwende auf beiden Geräten dasselbe Speicherkonto und dasselbe Sync-Passwort mit mindestens zwölf Zeichen. Bei Netzwerkspeichern muss auch der Ordner übereinstimmen. Wähle die gewünschten Inhalte und **Speichern und synchronisieren**. Die Option **Player-Steuerelemente synchronisieren** ist anfangs ausgeschaltet.
+
+**Das zweite Gerät fehlt?** Öffne die **Synchronisierungsübersicht**. Dort siehst du die letzte erfolgreiche Verbindung und die erkannten Geräte. Ein Gerät mit OneDrive und ein Gerät mit Google Drive gleichen sich nicht miteinander ab. Eine hochgeladene Sicherung allein aktiviert keinen automatischen Abgleich.
+
 ## Updates
 
-Unter **Einstellungen → Hilfe, Diagnose und Updates → Über das MediaCenter · Updates** kannst du nach Updates suchen. Bei einer Neuinstallation der stabilen Ausgabe sind Vorabversionen ausgeschaltet. Du kannst sie jederzeit in den Update-Einstellungen aktivieren. Wenn du bereits eine Auswahl gespeichert hast, bleibt sie beim Update erhalten. Die tägliche Prüfung ist freiwillig. Du bestätigst jede Installation selbst. Die Play-Ausgabe erhält Updates weiter über Google Play.
+Unter **Einstellungen → Hilfe, Diagnose und Updates → Über das MediaCenter · Updates** kannst du nach Updates suchen. Bei einer Neuinstallation der stabilen Ausgabe sind Vorabversionen ausgeschaltet. Aktiviere **Beta-Versionen einbeziehen**, wenn du auch Vorabversionen sehen möchtest. Wenn du bereits eine Auswahl gespeichert hast, bleibt sie beim Update erhalten. Die tägliche Prüfung ist freiwillig. Du bestätigst jede Installation selbst. Die Play-Ausgabe erhält Updates weiter über Google Play.
 
 Die GitHub-Ausgabe prüft vor der Übergabe an Android die Prüfsumme, Paketkennung, Version und Signatur.
 
