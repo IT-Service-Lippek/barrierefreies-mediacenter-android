@@ -1,11 +1,11 @@
-# Barrierefreies MediaCenter · Handbuch für Android und Android TV · 2.0.58
+# Barrierefreies MediaCenter · Handbuch für Android und Android TV · 2.0.59
 
 **Deutsch** · [English](en.md) · [Handbuch im Shop](https://it-service-lippek.de/mediacenter-android/#deutsch) · [Zur Übersicht](../README.md#deutsch)
 
 Dieses Handbuch begleitet Sie vom ersten Sender bis zum Umzug auf ein neues Gerät. Für einen schnellen Einstieg wählen Sie ein Thema. In der App finden Sie die passenden Einstellungen auch über die Suche, selbst wenn der Bereich zugeklappt ist.
 
 - [Im Google Play Store öffnen](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android)
-- [Android-APK 2.0.58 direkt herunterladen (11,6 MB)](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.58/MediaCenter-Android-2.0.58-68.apk) · [SHA-256-Prüfsumme](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.58/MediaCenter-Android-2.0.58-68.apk.sha256)
+- [Android-APK 2.0.59 direkt herunterladen (11,6 MB)](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) · [SHA-256-Prüfsumme](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256)
 - [Neueste stabile Version auf GitHub](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest)
 - [Preise und Lizenzen](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
@@ -48,19 +48,19 @@ Wählen Sie **Google Play**, wenn der Store Installation und Aktualisierungen ü
 
 ### Die signierte APK direkt installieren
 
-1. Laden Sie [MediaCenter 2.0.58 für Android und Android TV direkt herunter](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.58/MediaCenter-Android-2.0.58-68.apk) oder öffnen Sie die [jeweils neueste stabile Version](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest). Dort finden Sie unter **Assets** die Datei mit der Endung **.apk**. Die Datei .sha256 dient nur der Prüfung. Die ZIP-Archive sind keine Installationsdateien.
+1. Laden Sie [MediaCenter 2.0.59 für Android und Android TV direkt herunter](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) oder öffnen Sie die [jeweils neueste stabile Version](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest). Dort finden Sie unter **Assets** die Datei mit der Endung **.apk**. Die Datei .sha256 dient nur der Prüfung. Die ZIP-Archive sind keine Installationsdateien.
 2. Öffnen Sie in den Downloads Ihres Geräts die APK. Fragt Android nach einer Berechtigung, prüfen Sie zuerst, aus welcher App Sie die Datei öffnen. Erlauben Sie die Installation nur dieser App und bestätigen Sie die Installation. Anschließend können Sie die Erlaubnis in Android wieder entziehen.
 3. Öffnen Sie **Barrierefreies MediaCenter · GitHub**. Auf dem Fernseher können Sie die unveränderte APK auch mit einem Dateimanager von einem USB-Speicher öffnen, falls Ihr Gerät das unterstützt.
 
 ### Version und Datei vor dem Update prüfen
 
-Die [SHA-256-Datei für Build 68](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.58/MediaCenter-Android-2.0.58-68.apk.sha256) enthält die Prüfsumme der APK 2.0.58. Möchten Sie den Download am Windows-PC prüfen, öffnen Sie PowerShell im Downloadordner. Geben Sie `Get-FileHash .\MediaCenter-Android-2.0.58-68.apk -Algorithm SHA256` ein. Vergleichen Sie alle Zeichen mit der Prüfsummendatei. Groß- und Kleinschreibung spielen keine Rolle. Bei einer Abweichung brechen Sie die Installation ab.
+Die [SHA-256-Datei für Build 69](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) enthält die Prüfsumme der APK 2.0.59. Möchten Sie den Download am Windows-PC prüfen, öffnen Sie PowerShell im Downloadordner. Geben Sie `Get-FileHash .\MediaCenter-Android-2.0.59-69.apk -Algorithm SHA256` ein. Vergleichen Sie alle Zeichen mit der Prüfsummendatei. Groß- und Kleinschreibung spielen keine Rolle. Bei einer Abweichung brechen Sie die Installation ab.
 
-Für ein Update der GitHub-Beta 2.0.57 installieren Sie die stabile APK direkt darüber. Löschen Sie die bisherige App nicht. Wenn Android die Aktualisierung verweigert, prüfen Sie zuerst Ausgabe und Versionsnummer. Eine Play-Installation und eine GitHub-Installation sind zwei eigenständige Apps. Sie können nebeneinander laufen. Ihre Einstellungen, Konten und Senderlisten bleiben getrennt.
+Version 2.0.59 erkennt das GitHub-Projekt auch nach dem geplanten Wechsel des Kontonamens. Falls die bisherige App kein Update mehr findet, installieren Sie die oben verlinkte APK direkt über die GitHub-Beta 2.0.57 oder die stabile Ausgabe 2.0.58. Löschen Sie die bisherige App nicht. Wenn Android die Aktualisierung verweigert, prüfen Sie zuerst Ausgabe und Versionsnummer. Eine Play-Installation und eine GitHub-Installation sind zwei eigenständige Apps. Sie können nebeneinander laufen. Ihre Einstellungen, Konten und Senderlisten bleiben getrennt.
 
 ### Stabile Updates und Betaversionen
 
-Öffnen Sie **Einstellungen → Hilfe, Diagnose und Updates → Über das MediaCenter · Updates**. In der GitHub-Ausgabe können Sie sofort nachsehen oder die tägliche Suche bei geöffneter App einschalten. **Beta-Versionen einbeziehen** bietet auch Vorabversionen an. Wer ausschließlich stabile Updates möchte, lässt den Haken aus. Bei einer Neuinstallation von 2.0.58 ist er aus. Ihre bisher gespeicherte Auswahl bleibt bei einem Update erhalten.
+Öffnen Sie **Einstellungen → Hilfe, Diagnose und Updates → Über das MediaCenter · Updates**. In der GitHub-Ausgabe können Sie sofort nachsehen oder die tägliche Suche bei geöffneter App einschalten. **Beta-Versionen einbeziehen** bietet auch Vorabversionen an. Wer ausschließlich stabile Updates möchte, lässt den Haken aus. Bei einer Neuinstallation von 2.0.59 ist er aus. Ihre bisher gespeicherte Auswahl bleibt bei einem Update erhalten.
 
 Nach dem Herunterladen prüft die GitHub-App Paketname, Version, Signatur und Prüfsumme. Bestätigen Sie dann die Installation. Das Abwählen der Betas setzt eine bereits installierte Version nicht zurück. Ist Ihre Beta neuer als die letzte stabile Ausgabe, warten Sie auf eine höhere stabile Version. Für die Play-Ausgabe führen Sie das Update im Play Store durch.
 
