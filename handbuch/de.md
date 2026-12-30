@@ -517,7 +517,7 @@ Kehren Sie innerhalb einer Stunde in die App zurück. Bei einem Kauf über den T
 
 ### Automatische Aktivierung und Verlängerung unterscheiden
 
-**Aktivierung** schaltet die bezahlte Lizenz auf einem Gerät frei. **Verlängerung** betrifft weitere Zahlungen. Beim normalen Shop-Kauf einer Monats- oder Jahreslizenz schließen Sie kein Abo ab. Wenn Sie eine automatische Verlängerung möchten, können Sie diese gesondert im Shop-Kundenkonto unter **Meine Lizenzen** bestellen. Prüfen Sie vor Abschluss den Folgebetrag, die Gerätezahl, den ersten Abbuchungstermin und den Zahlungsdienst.
+**Aktivierung** schaltet die Lizenz auf einem Gerät frei. Für eine Monats- oder Jahreslizenz wählen Sie im Shop zuerst **Abo mit automatischer Verlängerung** oder **Einmalzahlung für einen Monat oder ein Jahr**. Danach wählen Sie Laufzeit und Gerätezahl. Prüfen Sie beim Abo den Folgepreis und das Datum der ersten Folgeabbuchung. Die angezeigte Schätzung gilt bei Zahlung heute. Sie bezahlen zunächst nur die erste Laufzeit. Bestätigen Sie die Verlängerung mit Ihrem Kundenkonto direkt auf der Bestätigungsseite oder später unter **Meine Lizenzen**. Prüfen Sie dabei den endgültigen Termin und geben Sie die wiederkehrende Zahlung bei Stripe oder PayPal frei. Ohne Bestätigung endet die Lizenz nach der bezahlten Laufzeit.
 
 Beim derzeitigen Standardangebot für die Verlängerung einer Jahreslizenz wird nach dem ersten Jahr monatlich der vereinbarte reguläre Monatspreis für dieselbe Gerätezahl abgebucht. Maßgeblich sind die Angaben zu Ihrem eigenen Vertrag. Prüfen und kündigen Sie eine Shop-Verlängerung im Shop, ein Google-Play-Abo bei Google Play. Das Entfernen der App oder eines Geräteplatzes beendet keine automatische Verlängerung.
 
