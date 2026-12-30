@@ -517,7 +517,7 @@ Return to the app within one hour. If you bought through the TV code, check the 
 
 ### Automatic activation and automatic renewal
 
-**Activation** enables your paid licence on a device. **Renewal** concerns later payments. A regular monthly or annual purchase in the shop does not start a subscription. You can order automatic renewal separately in your shop account under **Meine Lizenzen** (My licences). Check the recurring price, device count, first billing date and payment provider before confirming.
+**Activation** enables your licence on a device. For a monthly or annual licence, choose **Abo mit automatischer Verlängerung** (subscription with automatic renewal) or **Einmalzahlung für einen Monat oder ein Jahr** (one-time payment for a month or year) in the shop. Then select the term and number of devices. For a subscription, check the recurring price and the estimated first renewal date if you pay today. You pay only for the initial term at checkout. Use your shop account to confirm renewal on the order confirmation page or later under **Meine Lizenzen** (My licences). Check the final date and authorise recurring payments with Stripe or PayPal. Without confirmation, the licence expires at the end of the paid term.
 
 Under the current default renewal offer for an annual shop licence, after the first year you pay the agreed regular monthly rate for the same number of devices. Check the terms of your own order. Manage or cancel a shop renewal in the shop and a Google Play subscription in Google Play. Removing the app or releasing a device slot does not cancel renewal.
 
