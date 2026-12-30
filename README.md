@@ -8,7 +8,7 @@ Hier veröffentlicht IT-Service Lippek signierte Installationspakete und Version
 2. Lade unter „Assets“ die Datei mit der Endung **.apk** auf dein Gerät. Die automatisch erzeugten Quellcode-Archive sind keine Installationspakete.
 3. Öffne die APK und bestätige die Installation in Android. Wenn du der verwendeten App vorübergehend das Installieren erlaubst, kannst du die Erlaubnis danach wieder entziehen.
 
-Die App heißt **MediaCenter · GitHub**. Sie benötigt Android 8 oder neuer. Du kannst sie neben der [Google-Play-Ausgabe](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android) installieren. Beide Apps verwalten ihre Einstellungen und Senderlisten getrennt.
+Ab Version 2.0.58 heißt die App **Barrierefreies MediaCenter · GitHub**. Sie benötigt Android 8 oder neuer. Du kannst sie neben der [Google-Play-Ausgabe](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android) installieren. Beide Apps verwalten ihre Einstellungen und Senderlisten getrennt.
 
 ## Lizenz auf demselben Gerät nutzen
 
@@ -18,7 +18,7 @@ Käufe über Google Play verwaltest du weiter bei Google Play. In der GitHub-Aus
 
 ## Updates
 
-Unter **Einstellungen → Hilfe, Diagnose und Updates → Über das MediaCenter · Updates** kannst du nach Updates suchen. Bei einer frischen Installation der Beta sind Beta-Versionen vorausgewählt. Schalte diese Option aus, wenn du künftig nur neuere stabile Versionen erhalten möchtest. Die tägliche Prüfung ist freiwillig. Du bestätigst jede Installation selbst. Die Play-Ausgabe erhält Updates weiter über Google Play.
+Unter **Einstellungen → Hilfe, Diagnose und Updates → Über das MediaCenter · Updates** kannst du nach Updates suchen. Bei einer Neuinstallation der stabilen Ausgabe sind Vorabversionen ausgeschaltet. Du kannst sie jederzeit in den Update-Einstellungen aktivieren. Wenn du bereits eine Auswahl gespeichert hast, bleibt sie beim Update erhalten. Die tägliche Prüfung ist freiwillig. Du bestätigst jede Installation selbst. Die Play-Ausgabe erhält Updates weiter über Google Play.
 
 Die GitHub-Ausgabe prüft vor der Übergabe an Android die Prüfsumme, Paketkennung, Version und Signatur.
 
