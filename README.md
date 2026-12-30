@@ -26,7 +26,7 @@ Beide Apps können auf demselben Gerät installiert sein. Sie haben getrennte Ei
 2. Lade unter „Assets“ die Datei mit der Endung **.apk** auf dein Gerät. Die automatisch erzeugten Quellcode-Archive sind keine Installationspakete.
 3. Öffne die APK und bestätige die Installation in Android. Wenn du der verwendeten App vorübergehend das Installieren erlaubst, kannst du die Erlaubnis danach wieder entziehen.
 
-Ab Version 2.0.59 findet die GitHub-Ausgabe Updates unter dem neuen Kontonamen IT-Service-Lippek. Installiere das Update direkt über die GitHub-Beta 2.0.57 oder die stabile 2.0.58. Lass die bisherige App installiert, damit deine Daten erhalten bleiben.
+Ab Version 2.0.59 findet die GitHub-Ausgabe Updates unter dem neuen Kontonamen IT-Service-Lippek. Falls die GitHub-Beta 2.0.57 oder die stabile 2.0.58 einen Updatefehler meldet, lade die APK hier herunter und installiere sie direkt über die vorhandene App. Lass die bisherige App installiert, damit deine Daten erhalten bleiben.
 
 ### Fernsehen und TalkBack
 
@@ -82,7 +82,7 @@ Barrierefreies MediaCenter is an accessible media player for phones, tablets and
 
 Open the APK on your device. If Android asks for permission, allow only the app opening the download to install it. You can revoke this permission afterwards. The ZIP archives are not installers.
 
-Version 2.0.59 finds updates under our new GitHub name, IT-Service-Lippek. Install it over the 2.0.57 GitHub beta or the stable 2.0.58 release. Keep your existing app installed to retain your data.
+Version 2.0.59 finds updates under our new GitHub name, IT-Service-Lippek. If the 2.0.57 GitHub beta or stable 2.0.58 reports an update error, download the APK here and install it over the existing app. Keep your existing app installed to retain your data.
 
 Go to **Settings → Help, diagnostics and updates → About MediaCenter · Updates**. **Include beta versions** is off for a fresh stable installation. Updating keeps your previous choice. You can enable a daily check while the app is open. MediaCenter verifies the APK checksum, package name, version and signature before asking you to confirm installation.
 

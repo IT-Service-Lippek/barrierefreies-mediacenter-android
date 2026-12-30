@@ -56,7 +56,7 @@ Open the [Google Play listing](https://play.google.com/store/apps/details?id=de.
 
 The [SHA-256 file for build 69](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) contains the checksum of the 2.0.59 APK. To check a download on Windows, open PowerShell in the download folder. Run `Get-FileHash .\MediaCenter-Android-2.0.59-69.apk -Algorithm SHA256`. Compare every character with the checksum file. Uppercase and lowercase letters are equivalent. If the values differ, stop the installation.
 
-Starting with version 2.0.59, the app finds updates under our new GitHub name, IT-Service-Lippek. If your app stops finding updates, install the APK linked above over the 2.0.57 GitHub beta or the stable 2.0.58 release. Keep the existing app installed. If Android refuses an update, first check the edition and version number. Play and GitHub install as separate apps. They can coexist, each with its own settings, accounts and channel lists.
+Starting with version 2.0.59, the app finds updates under our new GitHub name, IT-Service-Lippek. If the 2.0.57 GitHub beta or the stable 2.0.58 release reports an update error, install the APK linked above over the existing app. Keep the existing app installed. If Android refuses an update, first check the edition and version number. Play and GitHub install as separate apps. They can coexist, each with its own settings, accounts and channel lists.
 
 ### Stable and beta updates
 
