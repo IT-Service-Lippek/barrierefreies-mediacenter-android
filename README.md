@@ -6,7 +6,7 @@
 
 ## Deutsch
 
-[Android-APK 2.0.59 direkt herunterladen (11,6 MB)](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) · [SHA-256-Prüfsumme](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) · [Google Play](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android)
+[Android-APK 2.0.59 direkt herunterladen (11,6 MB)](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) · [SHA-256-Prüfsumme](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) · [Google Play](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android)
 
 Das **[deutsche Handbuch](handbuch/de.md)** gibt es auch [im Shop](https://it-service-lippek.de/mediacenter-android/#deutsch). Darin findest du Schritt-für-Schritt-Anleitungen zur Einrichtung, zu TalkBack und Aufnahmen, zum Gerätewechsel und zum Abgleich zwischen Smartphone und Fernseher.
 
@@ -15,18 +15,18 @@ Mit dem Barrierefreien MediaCenter von IT-Service Lippek kannst du eigene Sender
 ### Welche Ausgabe passt zu mir?
 
 - [Im Google Play Store öffnen](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android) – Google Play übernimmt Installation und Updates. Die verfügbare Version hängt von deinem Gerät und deiner Testteilnahme ab.
-- [Aktuelle stabile GitHub-Version herunterladen](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest) – hier findest du die signierte APK, die Prüfsumme und die Änderungen. Ab 2.0.58 heißt diese Ausgabe **Barrierefreies MediaCenter · GitHub**.
+- [Aktuelle stabile GitHub-Version herunterladen](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/latest) – hier findest du die signierte APK, die Prüfsumme und die Änderungen. Ab 2.0.58 heißt diese Ausgabe **Barrierefreies MediaCenter · GitHub**.
 - [Android-Anleitung im Shop](https://it-service-lippek.de/mediacenter-android/) – TV-Quellen, Fernbedienung, TalkBack, Aufnahmen und häufige Fragen.
 
 Beide Apps können auf demselben Gerät installiert sein. Sie haben getrennte Einstellungen und Senderlisten. Für ein Update deiner bisherigen App bleibe bei derselben Ausgabe.
 
 ### GitHub-Ausgabe installieren
 
-1. Öffne die [aktuelle stabile Version](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest). Falls du eine Vorabversion suchst, findest du sie unter [allen Veröffentlichungen](https://github.com/blinddark/barrierefreies-mediacenter-android/releases) mit der Kennzeichnung „Pre-release“.
+1. Öffne die [aktuelle stabile Version](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/latest). Falls du eine Vorabversion suchst, findest du sie unter [allen Veröffentlichungen](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases) mit der Kennzeichnung „Pre-release“.
 2. Lade unter „Assets“ die Datei mit der Endung **.apk** auf dein Gerät. Die automatisch erzeugten Quellcode-Archive sind keine Installationspakete.
 3. Öffne die APK und bestätige die Installation in Android. Wenn du der verwendeten App vorübergehend das Installieren erlaubst, kannst du die Erlaubnis danach wieder entziehen.
 
-Mit 2.0.59 findet die GitHub-Ausgabe neue Versionen auch nach dem geplanten Wechsel unseres GitHub-Kontonamens. Installiere das Update direkt über die GitHub-Beta 2.0.57 oder die stabile 2.0.58. Lass die bisherige App installiert, damit deine Daten erhalten bleiben.
+Ab Version 2.0.59 findet die GitHub-Ausgabe Updates unter dem neuen Kontonamen IT-Service-Lippek. Installiere das Update direkt über die GitHub-Beta 2.0.57 oder die stabile 2.0.58. Lass die bisherige App installiert, damit deine Daten erhalten bleiben.
 
 ### Fernsehen und TalkBack
 
@@ -66,7 +66,7 @@ Die GitHub-Ausgabe prüft vor der Übergabe an Android die Prüfsumme, Paketkenn
 
 ## English
 
-[Download Android APK 2.0.59 directly (11.6 MB)](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) · [SHA-256 checksum](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) · [Google Play](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android)
+[Download Android APK 2.0.59 directly (11.6 MB)](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) · [SHA-256 checksum](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) · [Google Play](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android)
 
 The **[English user manual](handbuch/en.md)** is also [available in the shop](https://it-service-lippek.de/mediacenter-android/#english). It covers setup, TalkBack, recording, moving to another device and syncing a phone with a TV.
 
@@ -75,14 +75,14 @@ The **[English user manual](handbuch/en.md)** is also [available in the shop](ht
 Barrierefreies MediaCenter is an accessible media player for phones, tablets and Android TV devices running Android 8 or later. Bring your own playlists or a supported tuner. TV channels and provider subscriptions are not included.
 
 - [Google Play](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android) handles installation and updates. Versions can vary by device and testing track.
-- The [latest stable GitHub release](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest) includes a signed APK, its checksum and release notes. The app is called **Barrierefreies MediaCenter · GitHub** from 2.0.58.
-- [All releases](https://github.com/blinddark/barrierefreies-mediacenter-android/releases) includes builds marked **Pre-release**. Choose these only if you want to test new versions.
+- The [latest stable GitHub release](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/latest) includes a signed APK, its checksum and release notes. The app is called **Barrierefreies MediaCenter · GitHub** from 2.0.58.
+- [All releases](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases) includes builds marked **Pre-release**. Choose these only if you want to test new versions.
 
 ### Install and update
 
 Open the APK on your device. If Android asks for permission, allow only the app opening the download to install it. You can revoke this permission afterwards. The ZIP archives are not installers.
 
-Version 2.0.59 keeps update checks working after our planned GitHub account rename. Install it over the 2.0.57 GitHub beta or the stable 2.0.58 release. Keep your existing app installed to retain your data.
+Version 2.0.59 finds updates under our new GitHub name, IT-Service-Lippek. Install it over the 2.0.57 GitHub beta or the stable 2.0.58 release. Keep your existing app installed to retain your data.
 
 Go to **Settings → Help, diagnostics and updates → About MediaCenter · Updates**. **Include beta versions** is off for a fresh stable installation. Updating keeps your previous choice. You can enable a daily check while the app is open. MediaCenter verifies the APK checksum, package name, version and signature before asking you to confirm installation.
 

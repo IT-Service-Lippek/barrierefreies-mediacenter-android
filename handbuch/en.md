@@ -5,8 +5,8 @@
 Use this guide to set up your first channel, manage recordings or move to another device. Choose a topic to get started. In the app, search Settings to find an option even when its section is collapsed.
 
 - [Open in Google Play](https://play.google.com/store/apps/details?id=de.barrierefreiesmediacenter.android)
-- [Download the Android 2.0.59 APK directly (11.6 MB)](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) · [SHA-256 checksum](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256)
-- [Latest stable release on GitHub](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest)
+- [Download the Android 2.0.59 APK directly (11.6 MB)](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) · [SHA-256 checksum](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256)
+- [Latest stable release on GitHub](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/latest)
 - [Prices and licences](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
 ## Contents
@@ -48,15 +48,15 @@ Open the [Google Play listing](https://play.google.com/store/apps/details?id=de.
 
 ### Install the signed APK directly
 
-1. [Download MediaCenter 2.0.59 for Android and Android TV directly](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) or open the [latest stable release](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/latest). Under **Assets**, choose the file ending in **.apk**. The .sha256 file is for verification only. The ZIP archives are not installers.
+1. [Download MediaCenter 2.0.59 for Android and Android TV directly](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk) or open the [latest stable release](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/latest). Under **Assets**, choose the file ending in **.apk**. The .sha256 file is for verification only. The ZIP archives are not installers.
 2. Open the APK from Downloads on your device. If Android asks for permission, check which app is opening the file. Allow installation only for that app, then confirm the installation. You can revoke the permission afterwards in Android settings.
 3. Open **Barrierefreies MediaCenter · GitHub**. On a TV that supports USB storage, you can also use a file manager to open an unchanged copy of the APK from a USB drive.
 
 ### Check the version and the file
 
-The [SHA-256 file for build 69](https://github.com/blinddark/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) contains the checksum of the 2.0.59 APK. To check a download on Windows, open PowerShell in the download folder. Run `Get-FileHash .\MediaCenter-Android-2.0.59-69.apk -Algorithm SHA256`. Compare every character with the checksum file. Uppercase and lowercase letters are equivalent. If the values differ, stop the installation.
+The [SHA-256 file for build 69](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) contains the checksum of the 2.0.59 APK. To check a download on Windows, open PowerShell in the download folder. Run `Get-FileHash .\MediaCenter-Android-2.0.59-69.apk -Algorithm SHA256`. Compare every character with the checksum file. Uppercase and lowercase letters are equivalent. If the values differ, stop the installation.
 
-Version 2.0.59 will continue to find the project after the planned GitHub account rename. If your app stops finding updates, install the APK linked above over the 2.0.57 GitHub beta or the stable 2.0.58 release. Keep the existing app installed. If Android refuses an update, first check the edition and version number. Play and GitHub install as separate apps. They can coexist, each with its own settings, accounts and channel lists.
+Starting with version 2.0.59, the app finds updates under our new GitHub name, IT-Service-Lippek. If your app stops finding updates, install the APK linked above over the 2.0.57 GitHub beta or the stable 2.0.58 release. Keep the existing app installed. If Android refuses an update, first check the edition and version number. Play and GitHub install as separate apps. They can coexist, each with its own settings, accounts and channel lists.
 
 ### Stable and beta updates
 
