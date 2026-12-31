@@ -1,6 +1,6 @@
 # Barrierefreies MediaCenter · Android and Android TV user manual · 2.0.59
 
-[Deutsch](de.md) · **English** · [Manual in the shop](https://it-service-lippek.de/mediacenter-android/#english) · [Overview](../README.md#english)
+[Deutsch](de.md) · **English** · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Manual in the shop](https://it-service-lippek.de/mediacenter-android/#english) · [Overview](../README.md#english)
 
 Use this guide to set up your first channel, manage recordings or move to another device. Choose a topic to get started. In the app, search Settings to find an option even when its section is collapsed.
 

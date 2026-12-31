@@ -1,6 +1,6 @@
 # Barrierefreies MediaCenter · Handbuch für Android und Android TV · 2.0.59
 
-**Deutsch** · [English](en.md) · [Handbuch im Shop](https://it-service-lippek.de/mediacenter-android/#deutsch) · [Zur Übersicht](../README.md#deutsch)
+**Deutsch** · [English](en.md) · [Español](es.md) · [Français](fr.md) · [Italiano](it.md) · [Nederlands](nl.md) · [Polski](pl.md) · [Handbuch im Shop](https://it-service-lippek.de/mediacenter-android/#deutsch) · [Zur Übersicht](../README.md#deutsch)
 
 Dieses Handbuch begleitet Sie vom ersten Sender bis zum Umzug auf ein neues Gerät. Für einen schnellen Einstieg wählen Sie ein Thema. In der App finden Sie die passenden Einstellungen auch über die Suche, selbst wenn der Bereich zugeklappt ist.
 

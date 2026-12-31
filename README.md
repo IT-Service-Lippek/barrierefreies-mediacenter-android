@@ -2,7 +2,7 @@
 
 [Deutsch](#deutsch) · [English](#english)
 
-[Handbuch für Android und Android TV](handbuch/de.md) · [Android and Android TV user manual](handbuch/en.md)
+[Handbuch für Android und Android TV](handbuch/de.md) · [Android and Android TV user manual](handbuch/en.md) · [Español](handbuch/es.md) · [Français](handbuch/fr.md) · [Italiano](handbuch/it.md) · [Nederlands](handbuch/nl.md) · [Polski](handbuch/pl.md)
 
 ## Deutsch
 
