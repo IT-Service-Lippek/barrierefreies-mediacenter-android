@@ -9,6 +9,60 @@ Use this guide to set up your first channel, manage recordings or move to anothe
 - [Latest stable release on GitHub](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/latest)
 - [Prices and licences](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
+## MediaCenter for everyone
+
+[Contents](#contents)
+
+Music for friends tonight, a series tomorrow and an audiobook on Monday’s commute. Open **Library** and pick what you want to do. You can start with music, catch-up TV or DAISY before setting up live channels.
+
+- [Find music and series](#find-music-and-series)
+- [Use touch or the TV remote](#watch-with-touch-or-the-remote)
+- [Turn on captions](#turn-on-captions)
+- [Listen with TalkBack and audio description](#talkback-and-audio-description)
+- [Adjust text size and contrast](#adjust-text-size-and-contrast)
+- [Read a DAISY book](#daisy-audiobooks)
+
+### Find music and series
+
+![The TV library lists Media libraries just above Web apps and web offers. The latter opens music services and other providers.](bilder/bibliothek-tv-en.png)
+
+**Be the DJ tonight.** Select **Library → Web apps and web offers → Spotify**. Open the service in MediaCenter or use an app or browser. Sign in to Spotify and choose a playlist. Playback depends on your device and account.
+
+**Tomorrow is movie night.** Open **Library → Media libraries** and type a few words from the series title. Choose an episode from the results. If you see many titles, check the date or add the broadcaster’s name. The broadcaster decides how long each episode stays available.
+
+### Watch with touch or the remote
+
+On your phone, set up a TV source and select a channel. Tap **Full screen**, then tap the picture to see the controls. On TV, use the arrows to select an item and press **OK** to open it.
+
+With controls hidden during live TV, press **Right** for the next channel and **Left** for the previous one. **OK** shows the controls. During a film, the same arrow keys move through the video.
+
+### Turn on captions
+
+If you are deaf, hard of hearing or watching without sound, open the playback controls and select **Subtitles**. Choose a language and check a scene with dialogue. If there are no tracks, look for a captioned edition in the broadcaster’s library. External services have their own playback settings.
+
+### TalkBack and audio description
+
+On a phone, swipe right or left with one finger until you hear the button you want. Double-tap to activate it. On TV, use **Left** and **Right** in full screen to change live channels. In the player control settings you can choose what you hear after changing channels.
+
+Audio description explains what happens on screen between lines of dialogue. Select a described audio track or search for an edition with audio description. To hear text subtitles read aloud, enable that option in the audio track and subtitle settings.
+
+### Adjust text size and contrast
+
+Open Settings and find the section for profiles, language and appearance. Try larger or bolder text, then compare the light and dark themes. Return to the channel list and check that you can see the highlighted channel from your seat.
+
+### DAISY audiobooks
+
+DAISY is an audiobook format that lets you jump to chapters and sometimes to individual pages.
+
+1. Select **Library → DAISY audiobooks**.
+2. Choose **Open DAISY book as ZIP** for a complete ZIP file. For an extracted book, choose **Open DAISY folder** and grant access to the folder containing the navigation and audio files.
+3. Choose a chapter to start listening. If the book includes page markers, you can also jump directly to a page.
+4. Add a bookmark, such as “Saturday’s recipe”. When you open the same book again, choose that bookmark to continue.
+
+![The last two options in the DAISY menu open the complete book as a ZIP file or a folder.](bilder/daisy-tv-en.png)
+
+**Only one passage plays?** Open the whole book instead of an individual audio file. Keep any USB drive containing the book connected.
+
 ## Contents
 
 - [Installation and first steps](#installation-and-first-steps)
@@ -56,11 +110,11 @@ Open the [Google Play listing](https://play.google.com/store/apps/details?id=de.
 
 The [SHA-256 file for build 69](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) contains the checksum of the 2.0.59 APK. To check a download on Windows, open PowerShell in the download folder. Run `Get-FileHash .\MediaCenter-Android-2.0.59-69.apk -Algorithm SHA256`. Compare every character with the checksum file. Uppercase and lowercase letters are equivalent. If the values differ, stop the installation.
 
-Starting with version 2.0.59, the app finds updates under our new GitHub name, IT-Service-Lippek. If the 2.0.57 GitHub beta or the stable 2.0.58 release reports an update error, install the APK linked above over the existing app. Keep the existing app installed. If Android refuses an update, first check the edition and version number. Play and GitHub install as separate apps. They can coexist, each with its own settings, accounts and channel lists.
+If the GitHub edition cannot find an update, install the APK linked above over the existing app. Keep the existing app installed. If Android refuses an update, first check the edition and version number. Play and GitHub install as separate apps. They can coexist, each with its own settings, accounts and channel lists.
 
 ### Stable and beta updates
 
-Open **Settings → Help, diagnostics and updates → About MediaCenter · Updates**. In the GitHub edition, check now or enable daily checks while the app is open. **Include beta versions** also offers prereleases. Leave it off for stable updates only. It is off on a new installation of 2.0.59. Updating preserves a preference you have already saved.
+Open **Settings → Help, diagnostics and updates → About MediaCenter · Updates**. In the GitHub edition, check now or enable daily checks while the app is open. **Include beta versions** also offers prereleases. Leave it off for stable updates only. It is off on a new installation. Updating preserves a preference you have already saved.
 
 After downloading, the GitHub app checks the package name, version, signature and checksum. Confirm installation when prompted. Turning off betas does not roll back an installed version. If your beta is newer than the stable release, wait for a later stable build. Update the Play edition in Google Play.
 
@@ -109,7 +163,7 @@ In the programme preview, the video continues while you read the schedule. On TV
 
 ### Change channels or seek in full screen
 
-With the controls hidden, press **Left** on the remote for the previous live channel and **Right** for the next one. From 2.0.58 the TV shows the channel for four seconds, with the current title and times when available. The banner does not take focus. During a film or archive programme, the same keys seek backwards or forwards.
+With the controls hidden, press **Left** on the remote for the previous live channel and **Right** for the next one. When you switch channels, the TV shows the channel for four seconds, with the current title and times when available. The banner does not take focus. During a film or archive programme, the same keys seek backwards or forwards.
 
 On a touchscreen, swipe **across the video with two fingers**. For live TV, swipe left for the next channel or right for the previous one. In a film or archive programme, swipe right to seek forward or left to go back. Start inside the picture so you do not scroll the programme list by mistake.
 
@@ -424,17 +478,17 @@ Local files, cloud sign-ins, licences and scheduled recordings do not transfer t
 
 In the configuration menu, connect Google Drive. On the phone, choose the intended account, review the requested access and return to the app. Save the connection. Google Drive allows the app to access files it created or that were shared with it. If a file is missing, first check which account and folder you used.
 
-On TV, open the displayed QR link or Google address on another device. Enter the device code there and confirm the intended account. Return to the TV and save it. Request another code if it expired. If the GitHub edition keeps returning to account selection, check that you have version 2.0.58 or later.
+On TV, open the displayed QR link or Google address on another device. Enter the device code there and confirm the intended account. Return to the TV and save it. Request another code if it expired. If the GitHub edition keeps returning to account selection, check that your app is up to date.
 
 ### Connect OneDrive and check downloads
 
 Connect OneDrive. If a device code appears, enter it on the Microsoft page indicated by the app. Check the account and access to the application folder. When Microsoft confirms sign-in, close the browser window and return to MediaCenter. Save the connection. Check that the option to manage OneDrive appears.
 
-A successful upload shows that the app could write a file. Sync also has to find and read files from other installations. Version 2.0.58 supports additional OneDrive download addresses. If an error appears, check the step named in the overview. To test access to a manual backup, open an existing encrypted file as far as the password prompt and go back without restoring it.
+A successful upload shows that the app could write a file. Sync also has to find and read files from other installations. If an error appears, check the step named in the overview. To test access to a manual backup, open an existing encrypted file as far as the password prompt and go back without restoring it.
 
 ### Set up Nextcloud or WebDAV
 
-Create a dedicated folder on the server with read and write access. In 2.0.58 or later select **Nextcloud · WebDAV**. Enter a name and the full HTTPS address of the existing folder. An example is `https://cloud.example/remote.php/dav/files/name/MediaCenter/`. Replace the host and user path with your account’s WebDAV details. A browser link to the normal folder view is insufficient.
+Create a dedicated folder on the server with read and write access. Select **Nextcloud · WebDAV**. Enter a name and the full HTTPS address of the existing folder. An example is `https://cloud.example/remote.php/dav/files/name/MediaCenter/`. Replace the host and user path with your account’s WebDAV details. A browser link to the normal folder view is insufficient.
 
 For Nextcloud, use your username and an app password. Choose **Test and save**. Configure the same folder on the second device. The app uses separate subfolders for backups and sync. Do not append these names to an already configured base folder.
 
@@ -523,7 +577,7 @@ Under the current default renewal offer for an annual shop licence, after the fi
 
 ### Share one licence between editions on the same device
 
-1. Install both editions, each at least version 2.0.57, in the same Android user profile. Keep the activated app installed and check its licence online.
+1. Install the latest versions of both editions in the same Android user profile. Keep the activated app installed and check its licence online.
 2. Open the second app and go to **Settings → MediaCenter license → Use Pro from the other MediaCenter app**.
 3. Review and approve the request in the activated app. Check the expiry date and occupied slots in both editions afterwards.
 

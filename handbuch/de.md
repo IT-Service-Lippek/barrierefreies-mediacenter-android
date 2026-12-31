@@ -9,6 +9,60 @@ Dieses Handbuch begleitet Sie vom ersten Sender bis zum Umzug auf ein neues Ger�
 - [Neueste stabile Version auf GitHub](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/latest)
 - [Preise und Lizenzen](https://it-service-lippek.de/produkt/barrierefreies-mediacenter/)
 
+## MediaCenter für alle
+
+[Inhalt](#inhalt)
+
+Heute die Musik für Ihre Gäste, morgen eine Serie aus der Mediathek und am Montag ein Hörbuch auf dem Weg zur Arbeit. Öffnen Sie **Bibliothek** und wählen Sie, worauf Sie Lust haben. Musik, Mediatheken und DAISY können Sie auch ohne Senderliste nutzen.
+
+- [Musik und Serien finden](#musik-und-serien-finden)
+- [Mit Finger oder Fernbedienung fernsehen](#mit-finger-oder-fernbedienung-fernsehen)
+- [Untertitel einschalten](#untertitel-einschalten)
+- [Mit TalkBack und Audiodeskription hören](#talkback-und-audiodeskription)
+- [Schrift und Kontrast anpassen](#schrift-und-kontrast-anpassen)
+- [Ein DAISY-Buch öffnen und weiterlesen](#daisy-hörbücher)
+
+### Musik und Serien finden
+
+![In der Bibliothek am Fernseher stehen Mediatheken und direkt darunter Web-Apps und Webangebote. Dort finden Sie Musikdienste und weitere Anbieter.](bilder/bibliothek-tv-de.png)
+
+**Heute sind Sie der DJ.** Wählen Sie **Bibliothek → Web-Apps und Webangebote → Spotify**. Öffnen Sie den Dienst im MediaCenter oder in der App beziehungsweise im Browser. Melden Sie sich bei Spotify an und wählen Sie Ihre Playlist. Die Wiedergabe hängt von Ihrem Konto und dem Gerät ab.
+
+**Morgen ist Serienabend.** Wählen Sie **Bibliothek → Mediatheken**. Geben Sie einen Teil des Serientitels ein, öffnen Sie die Treffer und wählen Sie eine Folge. Viele Treffer? Ergänzen Sie den Sender oder prüfen Sie das Datum. Die Mediathek entscheidet, wie lange eine Folge verfügbar ist.
+
+### Mit Finger oder Fernbedienung fernsehen
+
+Auf dem Smartphone tippen Sie auf **TV-Quellen einrichten**, um Ihre Sender hinzuzufügen. Wählen Sie anschließend einen Sender und tippen Sie auf **Vollbild**. Ein Tipp ins Bild zeigt die Steuertasten. Am Fernseher wählen Sie mit den Pfeiltasten und bestätigen mit **OK**.
+
+Wenn die Steuertasten im Live-Vollbild ausgeblendet sind, wechselt **Rechts** zum nächsten und **Links** zum vorigen Sender. **OK** zeigt die Steuertasten. Bei einem Film springen Sie mit den Pfeilen in der Wiedergabe.
+
+### Untertitel einschalten
+
+Wenn Sie gehörlos oder schwerhörig sind oder ohne Ton schauen möchten, öffnen Sie während der Wiedergabe die Steuertasten. Wählen Sie **Untertitel** und dann die gewünschte Sprache. Prüfen Sie die Auswahl an einer Stelle mit Gespräch. Wird keine Spur angeboten, suchen Sie in der Mediathek nach einer anderen Fassung. Bei externen Diensten finden Sie die Auswahl im Player des Anbieters.
+
+### TalkBack und Audiodeskription
+
+Wischen Sie am Smartphone mit einem Finger nach rechts oder links, bis TalkBack die gewünschte Schaltfläche nennt. Ein Doppeltipp aktiviert sie. Am Fernseher können Sie im Live-Vollbild mit **Links** und **Rechts** umschalten. Unter **Player-Steuerelemente** passen Sie die Ansagen beim Senderwechsel an.
+
+**Audiodeskription** erklärt, was zwischen den Dialogen zu sehen ist. Wählen Sie dafür eine entsprechend benannte Tonspur oder suchen Sie in der Mediathek nach einer Fassung mit Audiodeskription. Wenn Sie Textuntertitel gesprochen hören möchten, aktivieren Sie das Vorlesen in den Einstellungen für Tonspur und Untertitel.
+
+### Schrift und Kontrast anpassen
+
+Öffnen Sie **Einstellungen → Profile, Sprache und Darstellung**. Probieren Sie eine größere oder kräftigere Schrift und das helle oder dunkle Design. Kehren Sie zur Senderliste zurück und prüfen Sie, ob Sie Sendername und Markierung von Ihrem Platz aus gut erkennen.
+
+### DAISY-Hörbücher
+
+DAISY ist ein Hörbuchformat, in dem Sie Kapitel und manchmal auch Seiten direkt anwählen können.
+
+1. Öffnen Sie **Bibliothek → DAISY-Hörbücher**.
+2. Wählen Sie **DAISY-Buch als ZIP öffnen**, wenn Sie eine einzelne ZIP-Datei erhalten haben. Ist das Buch entpackt, wählen Sie **DAISY-Ordner öffnen** und geben Sie den Ordner mit Inhaltsverzeichnis und Audiodateien frei.
+3. Wählen Sie ein Kapitel und starten Sie die Wiedergabe. Hat das Buch Seitenmarken, können Sie direkt zu einer Seite wechseln.
+4. Setzen Sie ein Lesezeichen, zum Beispiel „Rezept für Samstag“. Zum Weiterlesen öffnen Sie dasselbe Buch und wählen das Lesezeichen.
+
+![Die beiden unteren Einträge im DAISY-Menü öffnen das vollständige Buch als ZIP-Datei oder als Ordner.](bilder/daisy-tv-de.png)
+
+**Sie hören nur einen einzelnen Abschnitt?** Öffnen Sie das ganze Buch anstelle einer einzelnen Audiodatei. Lassen Sie einen verwendeten USB-Speicher angeschlossen.
+
 ## Inhalt
 
 - [Installation und erste Schritte](#installation-und-erste-schritte)
@@ -56,11 +110,11 @@ Wählen Sie **Google Play**, wenn der Store Installation und Aktualisierungen ü
 
 Die [SHA-256-Datei für Build 69](https://github.com/IT-Service-Lippek/barrierefreies-mediacenter-android/releases/download/v2.0.59/MediaCenter-Android-2.0.59-69.apk.sha256) enthält die Prüfsumme der APK 2.0.59. Möchten Sie den Download am Windows-PC prüfen, öffnen Sie PowerShell im Downloadordner. Geben Sie `Get-FileHash .\MediaCenter-Android-2.0.59-69.apk -Algorithm SHA256` ein. Vergleichen Sie alle Zeichen mit der Prüfsummendatei. Groß- und Kleinschreibung spielen keine Rolle. Bei einer Abweichung brechen Sie die Installation ab.
 
-Seit Version 2.0.59 findet die App Updates unter dem neuen GitHub-Namen IT-Service-Lippek. Auch wenn die GitHub-Beta 2.0.57 oder die stabile Ausgabe 2.0.58 einen Updatefehler meldet, können Sie die oben verlinkte APK direkt über die vorhandene App installieren. Löschen Sie die bisherige App nicht. Wenn Android die Aktualisierung verweigert, prüfen Sie zuerst Ausgabe und Versionsnummer. Eine Play-Installation und eine GitHub-Installation sind zwei eigenständige Apps. Sie können nebeneinander laufen. Ihre Einstellungen, Konten und Senderlisten bleiben getrennt.
+Falls die GitHub-Ausgabe kein Update findet, installieren Sie die oben verlinkte APK direkt über die vorhandene App. Löschen Sie die bisherige App nicht. Wenn Android die Aktualisierung verweigert, prüfen Sie zuerst Ausgabe und Versionsnummer. Eine Play-Installation und eine GitHub-Installation sind zwei eigenständige Apps. Sie können nebeneinander laufen. Ihre Einstellungen, Konten und Senderlisten bleiben getrennt.
 
 ### Stabile Updates und Betaversionen
 
-Öffnen Sie **Einstellungen → Hilfe, Diagnose und Updates → Über das MediaCenter · Updates**. In der GitHub-Ausgabe können Sie sofort nachsehen oder die tägliche Suche bei geöffneter App einschalten. **Beta-Versionen einbeziehen** bietet auch Vorabversionen an. Wer ausschließlich stabile Updates möchte, lässt den Haken aus. Bei einer Neuinstallation von 2.0.59 ist er aus. Ihre bisher gespeicherte Auswahl bleibt bei einem Update erhalten.
+Öffnen Sie **Einstellungen → Hilfe, Diagnose und Updates → Über das MediaCenter · Updates**. In der GitHub-Ausgabe können Sie sofort nachsehen oder die tägliche Suche bei geöffneter App einschalten. **Beta-Versionen einbeziehen** bietet auch Vorabversionen an. Wer ausschließlich stabile Updates möchte, lässt den Haken aus. Bei einer Neuinstallation ist er aus. Ihre bisher gespeicherte Auswahl bleibt bei einem Update erhalten.
 
 Nach dem Herunterladen prüft die GitHub-App Paketname, Version, Signatur und Prüfsumme. Bestätigen Sie dann die Installation. Das Abwählen der Betas setzt eine bereits installierte Version nicht zurück. Ist Ihre Beta neuer als die letzte stabile Ausgabe, warten Sie auf eine höhere stabile Version. Für die Play-Ausgabe führen Sie das Update im Play Store durch.
 
@@ -109,7 +163,7 @@ In der Programmvorschau läuft das Bild weiter, während Sie die Sendungsliste l
 
 ### Im Vollbild umschalten und springen
 
-Bei ausgeblendeten Steuerelementen schaltet **Links** am Fernseher zum vorherigen Live-Sender und **Rechts** zum nächsten. Ab 2.0.58 sehen Sie nach dem Wechsel vier Sekunden lang den Sender und, sofern vorhanden, den Titel der laufenden Sendung mit Zeiten. Die Einblendung übernimmt den Fokus nicht. In einem Film oder einer Archivsendung springen Sie stattdessen zurück oder vor.
+Bei ausgeblendeten Steuerelementen schaltet **Links** am Fernseher zum vorherigen Live-Sender und **Rechts** zum nächsten. Nach dem Wechsel sehen Sie vier Sekunden lang den Sender und, sofern vorhanden, den Titel der laufenden Sendung mit Zeiten. Die Einblendung übernimmt den Fokus nicht. In einem Film oder einer Archivsendung springen Sie stattdessen zurück oder vor.
 
 Auf dem Touchscreen wischen Sie mit **zwei Fingern über das Video**. Bei Live-TV führt eine Bewegung nach links zum nächsten Sender, eine Bewegung nach rechts zum vorherigen. Im Film oder Archiv spulen Sie nach rechts vor und nach links zurück. Beginnen Sie die Bewegung im Bild, damit Sie nicht versehentlich die Sendungsliste verschieben.
 
@@ -424,17 +478,17 @@ Unter **Sicherungsverlauf** können bis zu drei verschlüsselte Stände auf dies
 
 Öffnen Sie das Konfigurationsmenü und wählen Sie **Google Drive verbinden**. Wählen Sie am Smartphone das gewünschte Konto, prüfen Sie den angefragten Zugriff und kehren Sie zur App zurück. Speichern Sie die Verbindung. Google Drive gibt der App Zugriff auf Dateien, die sie erstellt hat oder die für sie freigegeben sind. Wenn eine Datei fehlt, kontrollieren Sie daher zuerst das Konto und den Speicherort.
 
-Am Fernseher öffnen Sie den angezeigten QR-Link oder die angegebene Google-Seite auf einem zweiten Gerät. Geben Sie den Gerätecode dort ein und bestätigen Sie das gewünschte Konto. Kehren Sie zum Fernseher zurück und speichern Sie es. Fordern Sie bei abgelaufenem Code einen neuen an. Wenn die GitHub-Ausgabe nach der Kontoauswahl wieder am Anfang landet, prüfen Sie zuerst, ob mindestens Version 2.0.58 installiert ist.
+Am Fernseher öffnen Sie den angezeigten QR-Link oder die angegebene Google-Seite auf einem zweiten Gerät. Geben Sie den Gerätecode dort ein und bestätigen Sie das gewünschte Konto. Kehren Sie zum Fernseher zurück und speichern Sie es. Fordern Sie bei abgelaufenem Code einen neuen an. Wenn die GitHub-Ausgabe nach der Kontoauswahl wieder am Anfang landet, prüfen Sie zuerst, ob Ihre App aktuell ist.
 
 ### OneDrive verbinden und den Download prüfen
 
 Wählen Sie **OneDrive verbinden**. Geben Sie einen angezeigten Gerätecode auf der angegebenen Microsoft-Seite ein. Überprüfen Sie Konto und Freigabe für den Anwendungsordner. Wenn Microsoft die Anmeldung bestätigt, schließen Sie das Browserfenster und wechseln Sie zurück ins MediaCenter. Speichern Sie den Zugang. Prüfen Sie danach, ob der Eintrag „OneDrive verwalten“ erscheint.
 
-Ein erfolgreicher Upload zeigt, dass die App schreiben konnte. Beim Abgleich muss sie zusätzlich Dateien anderer Installationen finden und lesen. Ab 2.0.58 unterstützt sie weitere OneDrive-Downloadadressen. Prüfen Sie bei einem Fehler in der Übersicht, bei welchem Schritt er auftritt. Zum Test einer manuellen Sicherung können Sie eine vorhandene Datei bis zur Passwortabfrage öffnen und wieder zurückgehen, ohne etwas zu übernehmen.
+Ein erfolgreicher Upload zeigt, dass die App schreiben konnte. Beim Abgleich muss sie zusätzlich Dateien anderer Installationen finden und lesen. Prüfen Sie bei einem Fehler in der Übersicht, bei welchem Schritt er auftritt. Zum Test einer manuellen Sicherung können Sie eine vorhandene Datei bis zur Passwortabfrage öffnen und wieder zurückgehen, ohne etwas zu übernehmen.
 
 ### Nextcloud oder WebDAV einrichten
 
-Legen Sie auf dem Server einen eigenen Ordner mit Lese- und Schreibzugriff an. Wählen Sie ab 2.0.58 **Nextcloud · WebDAV**. Tragen Sie den Namen und die vollständige HTTPS-Adresse des vorhandenen Ordners ein. Ein Beispiel ist `https://cloud.example/remote.php/dav/files/name/MediaCenter/`. Ersetzen Sie Server und Benutzerpfad durch die WebDAV-Angaben Ihres Kontos. Ein Link auf die normale Webansicht des Ordners genügt nicht.
+Legen Sie auf dem Server einen eigenen Ordner mit Lese- und Schreibzugriff an. Wählen Sie **Nextcloud · WebDAV**. Tragen Sie den Namen und die vollständige HTTPS-Adresse des vorhandenen Ordners ein. Ein Beispiel ist `https://cloud.example/remote.php/dav/files/name/MediaCenter/`. Ersetzen Sie Server und Benutzerpfad durch die WebDAV-Angaben Ihres Kontos. Ein Link auf die normale Webansicht des Ordners genügt nicht.
 
 Verwenden Sie bei Nextcloud einen Benutzernamen und ein App-Passwort. Wählen Sie **Prüfen und speichern**. Richten Sie auf dem zweiten Gerät denselben Ordner ein. Die App verwendet darunter „Sicherungen“ und „Synchronisierung“. Hängen Sie diese Namen nicht zusätzlich an die bereits eingerichtete Stammadresse an.
 
@@ -523,7 +577,7 @@ Beim derzeitigen Standardangebot für die Verlängerung einer Jahreslizenz wird 
 
 ### Eine Lizenz in beiden Ausgaben auf demselben Gerät nutzen
 
-1. Installieren Sie beide Ausgaben ab Version 2.0.57 im selben Android-Nutzerprofil. Lassen Sie die aktivierte App installiert und prüfen Sie dort die Lizenz online.
+1. Installieren Sie beide aktuellen Ausgaben im selben Android-Nutzerprofil. Lassen Sie die aktivierte App installiert und prüfen Sie dort die Lizenz online.
 2. Öffnen Sie die zweite App und wählen Sie **Einstellungen → MediaCenter-Lizenz → Pro aus der anderen MediaCenter-App übernehmen**.
 3. Prüfen und bestätigen Sie die Freigabe in der aktivierten App. Kontrollieren Sie danach auf beiden Seiten das Ablaufdatum und die Zahl der Plätze.
 
